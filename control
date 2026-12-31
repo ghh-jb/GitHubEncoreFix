@@ -1,0 +1,9 @@
+Package: c.ghh.githubencorecompat
+Name: GitHubEncoreFix
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: Fix for 'NSInternalInconsistencyException', reason: 'Invalid parameter not satisfying: interaction' in GitHub app when it is installed via Encore-Lite.
+Maintainer: untether
+Author: untether
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
